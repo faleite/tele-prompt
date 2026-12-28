@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tele-prompt</title>
+  </head>
+  <body>
+    <main id="app">
+      <h1>tele-prompt</h1>
+      <video id="preview" autoplay muted playsinline aria-label="Prévia da câmera"></video>
+      <video id="playback" controls playsinline hidden aria-label="Última gravação"></video>
+      <p id="status" role="status">Câmera e microfone desligados.</p>
+      <button id="capture" type="button">Ativar câmera</button>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
